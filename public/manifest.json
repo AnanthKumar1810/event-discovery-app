@@ -1,0 +1,18 @@
+{
+  "name": "AP & Global Event Finder",
+  "short_name": "Event Finder",
+  "description": "Discover local offline events in Andhra Pradesh and global online competitions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

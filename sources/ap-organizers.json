@@ -1,0 +1,67 @@
+{
+  "organizers": [
+    {
+      "name": "Ratan Tata Innovation Hub (RTIH)",
+      "url": "https://rtih.co.in",
+      "type": "organizer",
+      "region": "Andhra Pradesh"
+    },
+    {
+      "name": "Andhra Pradesh Innovation Society (APIS)",
+      "url": "https://apis.ap.gov.in",
+      "type": "organizer",
+      "region": "Andhra Pradesh"
+    },
+    {
+      "name": "APIS Innovation Challenges Portal",
+      "url": "https://apisinnovationchallenges.ap.gov.in",
+      "type": "organizer",
+      "region": "Andhra Pradesh"
+    },
+    {
+      "name": "Alcove Partners (a-Hub & HackAP)",
+      "url": "https://alcovepartners.com/events",
+      "type": "organizer",
+      "region": "Vizag"
+    },
+    {
+      "name": "TiE Vizag",
+      "url": "https://vizag.tie.org",
+      "type": "organizer",
+      "region": "Vizag"
+    },
+    {
+      "name": "CrossStack Vizag",
+      "url": "https://crossstack.in",
+      "type": "community",
+      "region": "Vizag"
+    },
+    {
+      "name": "Startup Grants Hub",
+      "url": "https://startupgrants.in",
+      "type": "aggregator",
+      "region": "India"
+    },
+    {
+      "name": "Ramachandra College of Engineering (PRAKALP)",
+      "url": "https://rceeluru.ac.in",
+      "type": "college",
+      "region": "Eluru"
+    },
+    {
+      "name": "Andhra University Incubation Centre (a-Hub)",
+      "url": "https://ahub.in",
+      "type": "organizer",
+      "region": "Vizag"
+    }
+  ],
+  "telegram_channels": [
+    "ap_startups",
+    "vizag_tech_community",
+    "crossstack_vizag"
+  ],
+  "luma_pages": [
+    "https://lu.ma/vizag-founders",
+    "https://lu.ma/rtih-amaravati"
+  ]
+}
