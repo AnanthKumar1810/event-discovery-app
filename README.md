@@ -1,5 +1,11 @@
 # AP & Global Event Finder PWA
 
+## Review the project
+
+**Review discovery from the event list.** Follow the local setup and open the PWA. Compare filters against the source links on event cards. The extraction path uses Gemini and the running application uses SQLite.
+
+[Local setup](#getting-started) · [Source definitions](sources/) · [Application](src/)
+
 An installable Progressive Web App (PWA) that aggregates, extracts, and allows fast client-side searching of offline technology/business events in Andhra Pradesh (AP) and global online competitions.
 
 ## Tech Stack
