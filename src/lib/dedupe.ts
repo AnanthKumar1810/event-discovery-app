@@ -1,18 +1,23 @@
 import { EventRecord } from './db';
 
+// Unicode letters, marks and numbers preserve Indic writing systems.
+const nonWord = new RegExp('[^\\p{L}\\p{M}\\p{N}]+', 'gu');
+
 function normalizeTitle(title: string): string {
   return title
+    .normalize('NFC')
     .toLowerCase()
     .replace(/\bap\b/g, 'andhra pradesh')
-    .replace(/[^a-z0-9]/g, '')
+    .replace(nonWord, '')
     .trim();
 }
 
 function getWordSet(title: string): Set<string> {
   const words = title
+    .normalize('NFC')
     .toLowerCase()
     .replace(/\bap\b/g, 'andhra pradesh')
-    .replace(/[^a-z0-9\s]/g, '')
+    .replace(nonWord, ' ')
     .split(/\s+/)
     .filter(w => w.length >= 2 && w !== 'and' && w !== 'the' && w !== 'for' && w !== 'our');
   return new Set(words);
@@ -48,7 +53,7 @@ export function deduplicateEvents(events: EventRecord[]): EventRecord[] {
     const isDuplicate = deduped.some((existing) => {
       const norm1 = normalizeTitle(event.title);
       const norm2 = normalizeTitle(existing.title);
-      const titleMatch = norm1 === norm2 || wordSimilarity(event.title, existing.title) >= 0.6;
+      const titleMatch = (norm1.length > 0 && norm1 === norm2) || wordSimilarity(event.title, existing.title) >= 0.6;
       const dateMatch = datesAreClose(event.date_start, existing.date_start, 2);
       return titleMatch && dateMatch;
     });
